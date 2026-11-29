@@ -1,0 +1,10 @@
+{
+  "description": "A financial command center for business owners to explore cash flow, forecast risks, test scenarios, manage actions, and verify outcomes with evidence.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
